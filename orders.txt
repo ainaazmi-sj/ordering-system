@@ -1,0 +1,49 @@
+# Customer
+D001,s,hot,normal,2
+F001,m,medium,1
+D004,s,hot,none,1
+# Customer
+D002,m,cold,less,1
+D005,m,hot,normal,2
+F002,l,spicy,1
+F006,s,none,1
+# Customer
+F004,m,none,1
+D003,l,hot,normal,1
+D006,s,hot,less,2
+# Customer
+F003,m,super spicy,2
+D001,m,hot,normal,1
+D008,l,cold,less,1
+# Customer
+F007,l,spicy,1
+F005,l,medium,1
+D005,m,hot,normal,1
+D004,s,hot,none,1
+# Customer
+F001,s,medium,1
+F001,s,medium,2
+D002,m,cold,less,2
+D007,m,hot,normal,1
+# Customer
+D003,l,hot,normal,1
+F003,m,medium,1
+F006,s,none,1
+D006,s,hot,less,1
+# Customer
+D001,s,hot,normal,1
+F002,l,spicy,2
+D004,s,hot,none,1
+F005,l,super spicy,1
+# Customer
+F004,m,none,1
+D002,m,cold,less,1
+F001,m,medium,1
+D005,m,hot,normal,1
+# Customer
+F007,l,spicy,1
+F003,m,super spicy,2
+D008,l,cold,less,1
+D007,m,hot,normal,1
+
+

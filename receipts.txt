@@ -1,0 +1,378 @@
+=====================RECEIPT====================
+Receipt NO: R1
+Date: 22/01/2026 16:27
+
+Item ID: D001
+Item Name: Latte
+Price: RM7.00
+Quantity: 2
+Cup Size:s
+Temperature:hot
+Sugar Level:normal
+
+Item ID: F001
+Item Name: Fried Rice
+Price: RM8.20
+Quantity: 1
+Portion Size:m
+Spicy Level:medium
+
+Item ID: D004
+Item Name: Americano
+Price: RM5.50
+Quantity: 1
+Cup Size:s
+Temperature:hot
+Sugar Level:none
+
+Sub Total: RM27.70
+Tax (6%): RM1.66
+TOTAL: RM29.36
+==============================================
+
+
+=====================RECEIPT====================
+Receipt NO: R2
+Date: 22/01/2026 16:27
+
+Item ID: D002
+Item Name: Milk Tea
+Price: RM6.00
+Quantity: 1
+Cup Size:m
+Temperature:cold
+Sugar Level:less
+
+Item ID: D005
+Item Name: Mocha
+Price: RM8.50
+Quantity: 2
+Cup Size:m
+Temperature:hot
+Sugar Level:normal
+
+Item ID: F002
+Item Name: Lamb Steak
+Price: RM20.20
+Quantity: 1
+Portion Size:l
+Spicy Level:spicy
+
+Item ID: F006
+Item Name: Caesar Salad
+Price: RM8.50
+Quantity: 1
+Portion Size:s
+Spicy Level:none
+
+Sub Total: RM51.70
+Tax (6%): RM3.10
+TOTAL: RM54.80
+==============================================
+
+
+=====================RECEIPT====================
+Receipt NO: R3
+Date: 22/01/2026 16:27
+
+Item ID: F004
+Item Name: Spaghetti Carbonara
+Price: RM13.20
+Quantity: 1
+Portion Size:m
+Spicy Level:none
+
+Item ID: D003
+Item Name: Chocolate
+Price: RM8.50
+Quantity: 1
+Cup Size:l
+Temperature:hot
+Sugar Level:normal
+
+Item ID: D006
+Item Name: Green Tea
+Price: RM6.00
+Quantity: 2
+Cup Size:s
+Temperature:hot
+Sugar Level:less
+
+Sub Total: RM33.70
+Tax (6%): RM2.02
+TOTAL: RM35.72
+==============================================
+
+
+=====================RECEIPT====================
+Receipt NO: R4
+Date: 22/01/2026 16:27
+
+Item ID: F003
+Item Name: Chicken Burger
+Price: RM7.20
+Quantity: 2
+Portion Size:m
+Spicy Level:super spicy
+
+Item ID: D001
+Item Name: Latte
+Price: RM8.00
+Quantity: 1
+Cup Size:m
+Temperature:hot
+Sugar Level:normal
+
+Item ID: D008
+Item Name: Strawberry Matcha
+Price: RM15.50
+Quantity: 1
+Cup Size:l
+Temperature:cold
+Sugar Level:less
+
+Sub Total: RM37.90
+Tax (6%): RM2.27
+TOTAL: RM40.17
+==============================================
+
+
+=====================RECEIPT====================
+Receipt NO: R5
+Date: 22/01/2026 16:27
+
+Item ID: F007
+Item Name: Grilled Salmon
+Price: RM22.20
+Quantity: 1
+Portion Size:l
+Spicy Level:spicy
+
+Item ID: F005
+Item Name: Beef Lasagna
+Price: RM16.20
+Quantity: 1
+Portion Size:l
+Spicy Level:medium
+
+Item ID: D005
+Item Name: Mocha
+Price: RM8.50
+Quantity: 1
+Cup Size:m
+Temperature:hot
+Sugar Level:normal
+
+Item ID: D004
+Item Name: Americano
+Price: RM5.50
+Quantity: 1
+Cup Size:s
+Temperature:hot
+Sugar Level:none
+
+Sub Total: RM52.40
+Tax (6%): RM3.14
+TOTAL: RM55.54
+==============================================
+
+
+=====================RECEIPT====================
+Receipt NO: R6
+Date: 22/01/2026 16:27
+
+Item ID: F001
+Item Name: Fried Rice
+Price: RM7.00
+Quantity: 1
+Portion Size:s
+Spicy Level:medium
+
+Item ID: F001
+Item Name: Fried Rice
+Price: RM7.00
+Quantity: 2
+Portion Size:s
+Spicy Level:medium
+
+Item ID: D002
+Item Name: Milk Tea
+Price: RM6.00
+Quantity: 2
+Cup Size:m
+Temperature:cold
+Sugar Level:less
+
+Item ID: D007
+Item Name: Strawberry Milkshake
+Price: RM13.50
+Quantity: 1
+Cup Size:m
+Temperature:hot
+Sugar Level:normal
+
+Sub Total: RM46.50
+Tax (6%): RM2.79
+TOTAL: RM49.29
+==============================================
+
+
+=====================RECEIPT====================
+Receipt NO: R7
+Date: 22/01/2026 16:27
+
+Item ID: D003
+Item Name: Chocolate
+Price: RM8.50
+Quantity: 1
+Cup Size:l
+Temperature:hot
+Sugar Level:normal
+
+Item ID: F003
+Item Name: Chicken Burger
+Price: RM7.20
+Quantity: 1
+Portion Size:m
+Spicy Level:medium
+
+Item ID: F006
+Item Name: Caesar Salad
+Price: RM8.50
+Quantity: 1
+Portion Size:s
+Spicy Level:none
+
+Item ID: D006
+Item Name: Green Tea
+Price: RM6.00
+Quantity: 1
+Cup Size:s
+Temperature:hot
+Sugar Level:less
+
+Sub Total: RM30.20
+Tax (6%): RM1.81
+TOTAL: RM32.01
+==============================================
+
+
+=====================RECEIPT====================
+Receipt NO: R8
+Date: 22/01/2026 16:27
+
+Item ID: D001
+Item Name: Latte
+Price: RM7.00
+Quantity: 1
+Cup Size:s
+Temperature:hot
+Sugar Level:normal
+
+Item ID: F002
+Item Name: Lamb Steak
+Price: RM20.20
+Quantity: 2
+Portion Size:l
+Spicy Level:spicy
+
+Item ID: D004
+Item Name: Americano
+Price: RM5.50
+Quantity: 1
+Cup Size:s
+Temperature:hot
+Sugar Level:none
+
+Item ID: F005
+Item Name: Beef Lasagna
+Price: RM16.20
+Quantity: 1
+Portion Size:l
+Spicy Level:super spicy
+
+Sub Total: RM69.10
+Tax (6%): RM4.15
+TOTAL: RM73.25
+==============================================
+
+
+=====================RECEIPT====================
+Receipt NO: R9
+Date: 22/01/2026 16:27
+
+Item ID: F004
+Item Name: Spaghetti Carbonara
+Price: RM13.20
+Quantity: 1
+Portion Size:m
+Spicy Level:none
+
+Item ID: D002
+Item Name: Milk Tea
+Price: RM6.00
+Quantity: 1
+Cup Size:m
+Temperature:cold
+Sugar Level:less
+
+Item ID: F001
+Item Name: Fried Rice
+Price: RM8.20
+Quantity: 1
+Portion Size:m
+Spicy Level:medium
+
+Item ID: D005
+Item Name: Mocha
+Price: RM8.50
+Quantity: 1
+Cup Size:m
+Temperature:hot
+Sugar Level:normal
+
+Sub Total: RM35.90
+Tax (6%): RM2.15
+TOTAL: RM38.05
+==============================================
+
+
+=====================RECEIPT====================
+Receipt NO: R10
+Date: 22/01/2026 16:27
+
+Item ID: F007
+Item Name: Grilled Salmon
+Price: RM22.20
+Quantity: 1
+Portion Size:l
+Spicy Level:spicy
+
+Item ID: F003
+Item Name: Chicken Burger
+Price: RM7.20
+Quantity: 2
+Portion Size:m
+Spicy Level:super spicy
+
+Item ID: D008
+Item Name: Strawberry Matcha
+Price: RM15.50
+Quantity: 1
+Cup Size:l
+Temperature:cold
+Sugar Level:less
+
+Item ID: D007
+Item Name: Strawberry Milkshake
+Price: RM13.50
+Quantity: 1
+Cup Size:m
+Temperature:hot
+Sugar Level:normal
+
+Sub Total: RM65.60
+Tax (6%): RM3.94
+TOTAL: RM69.54
+==============================================
+

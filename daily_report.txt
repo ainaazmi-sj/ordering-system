@@ -1,0 +1,19 @@
+========DAILY REPORT========
+Total Sales: RM 477.74
+
+Remaining Stock:
+D001 - Latte | Stock Left: 46
+D002 - Milk Tea | Stock Left: 36
+D003 - Chocolate | Stock Left: 28
+D004 - Americano | Stock Left: 42
+D005 - Mocha | Stock Left: 21
+D006 - Green Tea | Stock Left: 32
+D007 - Strawberry Milkshake | Stock Left: 28
+D008 - Strawberry Matcha | Stock Left: 33
+F001 - Fried Rice | Stock Left: 25
+F002 - Lamb Steak | Stock Left: 17
+F003 - Chicken Burger | Stock Left: 20
+F004 - Spaghetti Carbonara | Stock Left: 13
+F005 - Beef Lasagna | Stock Left: 8
+F006 - Caesar Salad | Stock Left: 16
+F007 - Grilled Salmon | Stock Left: 10

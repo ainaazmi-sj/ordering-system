@@ -1,0 +1,357 @@
+
+//QUESTION 3
+//JULY 2023
+//a
+public class ImportedFruit extends Fruit{
+    int permit;
+    int certNum;
+    boolean quarantineTreat;
+    int days;
+    
+    public ImportedFruit(String name,double weight,double price,int permit,int certNum,boolean quarantineTreat,int days){
+        super(name,weight,price);
+        this.permit=permit;
+        this.certNum=certNum;
+        this.quarantineTreat=quarantineTreat;
+        this.days=days;
+    }
+    public void setPermit(int permit){
+        this.permit=permit;
+    }
+    public void setCerNum(int certNum){
+        this.certNum=certNum;
+    }
+    public void setQuarantineTreat(boolean quarantineTreat){
+        this.quarantineTreat=quarantineTreat;
+    }
+    public void setDays(int days){
+        this.days=days;
+    }
+    public int getPermit(){
+        return permit;
+    }
+    public int getCertNum(){
+        return certNum;
+    }
+    public boolean getQuarantineTreat(){
+        return quarantineTreat;
+    }
+    public int getDays(){
+        return days;
+    }
+    public String toString(){
+        return super.toString()+"\nNumber of permit"+permit+"\nCertificate number:"+certNum+"\nQuarantine Treatment:"+quarantineTreat+"\nDays:"+days;
+    }
+public double calculateFee() {
+    double permitFee = 15.00 * importPermit;  // Fixed variable name
+    
+    double inspectionFee;
+    if (weight <= 1000)
+        inspectionFee = 2.00;  // Flat rate, not 2*weight
+    else
+        inspectionFee = 2.00 + ((weight - 1000) * 1.00);
+    
+    double complianceFee;
+    if (weight <= 1000)
+        complianceFee = 2.00;  // Flat rate, not 2*weight
+    else
+        complianceFee = 2.00 + ((weight - 1000) * 1.00);
+    
+    double quarantineFee = 0.0;
+    if (quarantineTreatment.equalsIgnoreCase("Yes")) {
+        quarantineFee = (weight / 1000) * quarantineDays * 25.00;
+    }
+    
+    return permitFee + inspectionFee + complianceFee + quarantineFee;
+}
+}
+//b
+//i
+ImportedFruit[] fruits = new ImportedFruit[100];
+//ii
+for(int i=0;i<fruits.length;i++){
+    System.out.println("Fruit name:");
+    String nme=scan.nextLine();
+    System.out.println("Weight:");
+    double wgt=scan.nextDouble();
+    System.out.println("Price:");
+    double prc=scan.nextDouble();
+    System.out.println("Number of permit:");
+    int prt=scan.nextInt();
+    System.out.println("Certificate number:");
+    int crt=scan.nextInt();
+    System.out.println("Quarantine treatment:");
+    boolean trt=scan.nextBoolean();
+    System.out.println("Number of days:");
+    int dy=scan.nextInt();
+    fruits[i]=new ImportedFruits(nme,wgt,prc,prt,crt,trt,dy);
+}
+//iii
+for(int i=0;i<fruits.length;i++){
+    if(fruits[i].getWeight()==10000 && fruits[i]. getQuarantineTreat()){
+        System.out.println("Information"+fruits[i].toString()+fruits[i].calculateFee());
+    }
+}
+//FEB 2025
+//a
+public String toString(){
+    return super.toString()+"\nGuardian name:"+guardianName+"\nGuardian Contact Number:"+guardianContactNum+"\nArt Medium"+artMedium;
+}
+//b
+public char detCategory(){
+    char category='';
+    if(super.getAge()>=4 && super.getAge()<=6)
+    category='A'
+    else if (super.getAge()>=7 && super.getAge()<=9)
+    category='B'
+    else if (super.getAge()>=10 && super.getAge()<=12)
+    category='C'
+    return category;
+}
+//c
+//i
+Kids[] kid= new Kids[30];
+//ii
+for(int i=0;i<kid.length;i++){
+System.out.println("Participant name:");
+String name=scan.nextLine();
+System.out.println("Age:");
+int age=scan.nextInt();
+System.out.println("Gender:");
+char gdr=scan.next().chatAt(0);
+System.out.println("Guardian name:");
+String gnme=scan.nextLine();
+System.out.println("Guardian Contact number:");
+String gnum=scan.nextLine();
+System.out.println("Art medium:");
+int art=scan.nextInt();
+
+kid[i]=new Kids(name,age,gdr,gnme,gnum,art);
+}    
+//iii
+for(int i=0;i<kid.length;i++){
+    if(kid[i].detCategory()=='A'){
+        System.out.println("Participant name:"+kid[i].getParticipantName);
+        System.out.println("Guardian's name:"+kid[i].getGuardianName);
+        System.out.println("Contact number"+kid[i].getGuardianContactNum);
+    }
+}
+//iv
+int countP=0;
+int countC=0;
+for(int i=0;i<kid.length;i++){
+    if(kid[i].getArtMedium()==1){
+        countP++;
+    }else
+        countC++;
+}
+System.out.println("Color pencil:"+countP);
+System.out.println("Crayons:"+countC);
+//v
+double totFee=0;
+for(int i=0;i<kid.length;i++){
+    if(kid[i].detCategory()=='A'){
+        totFee+=10;
+    }else if(kid[i].detCategory()=='B'){
+        totFee+=15;
+    }else if(kid[i].detCategory()=='C'){
+        totFee+=20;
+    }
+}
+System.out.println("Total Fee collected:"+totFee);
+//vi
+int countF=0;
+int countM=0;
+for(int i=0;i<kid.length;i++){
+    if(kid[i].getGender()=='F'){
+        countF++;
+    }else if(kid[i].getGender()=='M'){
+        countM++;
+    }
+}
+if(countF>countM)
+System.out.println("Female participants is more than males.");
+else if(countF<countM)
+System.out.println("Males participents is more than females");
+else
+System.out.println("Males participents is equals with females");
+
+//JULY 2024
+//a
+/* It's inheritance where KinabaluHiker as superclass and FerrataHiker as subclass. The KinabaluHiker class contains all the general attributes and method while the FerrateHiker contains the attributes of KinabaluHiker and also it'self attributes which more specific.*/
+//b
+//Normal Hiker
+public class NormalHiker extends KinabaluHiker{}
+public class FerrataHiker extends KinabaluHiker{}
+//c
+public NormalHiker(String hikerID,String hikerName,int trail,boolean porter,int weightOfLoad){
+    super(hikerID,hikerName);
+    this.trail=trail;
+    this.porter=porter;
+    this.weightOfLoad=weightOfLoad;
+}
+//d
+//normalHiker
+public double calcPayment(){
+    double payment=850;
+    if(trail==1){
+        payment+=10;
+    }else if(trail==2){
+        payment+=20;
+    }
+    if(porter){
+        payment+=(weightOfLoad*10);
+    }
+    return payment;
+}
+//ferrataHiker
+public double calcPayment(){
+    double payment=1000;
+    if(grading==1){
+        payment+=150;
+    }else if(grading==2){
+        payment+=300;
+    }if(route==1){
+        payment+=200;
+    }else if(route==2){
+        payment+=400;
+    }
+    return payment;
+}
+//e
+//i
+NormalHiker[] nh= new NormalHiker[50];
+FerrataHiker[] fh= new FerrataHiker[50];
+//ii
+int count=0;
+for(int i=0;i<fh.length;i++){
+    if(fh[i].getRoute()==1){
+        count++;
+    }
+}
+System.out.println("Number of hiker:"+count);
+//iii
+for(int i=0;i<nh.length;i++){
+    if(nh[i].calcPayment()>1000){
+        System.out.println(nh[i].toString());
+        System.out.println("Payment:"+nh[i].calcPayment());
+    }
+}
+//JAN 2024
+//a
+public BedSheet(String itemID,String brand,double price,String material,String size,int threads){
+    super(itemID,brand,price);
+    this.material=material;
+    this.size=size;
+    this.threads=threads;
+}
+//b
+public String toString(){
+    return super.toString+"\nMaterial:"+material+"\nSize:"+size+"\nThreads:"+threads;
+}
+//c
+public double calcAfterDisc(String tagColour){
+    double priceD=0;
+    if(tagColour.equalsIgnoreCase("Yellow")){
+        priceD=price*0.70;
+    }else if(tagColour.equalsIgnoreCase("Blue")){
+        priceD=price*0.65;
+    }else if(tagColour.equalsIgnoreCase("White")){
+        priceD=price;
+    }
+    return priceD;
+}
+//d
+//i
+bedS[i]= new BedSheet(itemID,brand,price,material,size,threads);
+//ii
+for(int=0;i<bedS.length;i++){
+    if(bedS[i].getSize().equalsIgnoreCase("King")){
+        System.out.println("Item id:"+bedS[i].getItemID());
+    }
+}
+//iii
+for(int i=0;i<bedS.length;i++){
+    System.out.println("Enter the colour tag:");
+    String tagColour=scan.nextLine;
+    double tot=bedS[i].calcAfterDisc(tagColour);
+    System.out.println("Total price:"+tot);
+    
+}
+//iv
+double average=0;
+double tot=0;
+int count=0;
+for(int i=0;i<bedS.length;i++){
+    if(bedS[i].getSize().equalsIgnoreCase("single")){
+        double tot+=bedS[i].getPrice();
+        count++;
+    }
+}
+average=tot/count;
+System.out.println("Average price:"+average);
+//FEB 2023
+//a
+public RentalService(String custICNo,String custName,String custPhoneNo){
+    this.custICNo=custICNo;
+    this.custName=custName;
+    this.custPhoneNo=custPhoneNo;
+}
+public CarRental(String custICNo,String custName,String custPhoneNo,double period,boolean driver){
+    super(custICNo,custName,custPhoneNo);
+    this.period=period;
+    this.driver=driver;
+}
+//b
+public String toString(){
+    return"\nCustomer IC:"+custICNo+"\nCustomer name:"+custName+"\nCustomer no.Phone:"+custPhoneNo;
+}
+public String toString(){
+    return super.toString()+"\nPeriod:"+period+"\nDriver:"+driver;
+}
+//c
+public double calcCharge(){
+    double charge=0;
+    if(period<=6){
+        charge=185;
+    }else if(period<=12){
+        charge=230;
+    }else if(period<=24){
+        charge=285;
+        
+    }else if(period>24){
+        charge=285+((period-24)*25);
+    }
+    return charge;
+}
+//d
+//i
+CarRental[] cr= new CarRental[10];
+//ii
+for(int i=0;i<cr.length;i++){
+    System.out.println("Enter customer's IC number:");
+    String ic=scan.nextLine();
+    System.out.println("Enter customer's name:");
+    String nme=scan.nextLine();
+    System.out.println("Enter customer's phone number:");
+    String num=scan.nextLine();
+    System.out.println("Enter rental period in hours:");
+    double prd=scan.nextDouble();
+    System.out.println("true if customer need driver:");
+    boolean drv=scan.nextBoolean();
+    
+    cr[i]=new CarRental(ic,nme,num,prd,drv);
+    
+}
+//iii
+double totAmount=0;
+for(int i=0;i<cr.length;i++){
+    totAmount+=cr[i].calcCharge();
+}
+System.out.println("Total amount of car rental:"+totAmount);
+//iv
+for(int i=0;i<cr.length;i++){
+    if(cr[i].getDriver()==true){
+        System.out.println("Name:"+cr[i].getcustName());
+    }
+}

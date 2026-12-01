@@ -1,0 +1,22 @@
+# ======================
+# DRINK MENU
+# ======================
+D001,Latte,6.50,50
+D002,Milk Tea,5.00,40
+D003,Chocolate,7.00,30
+D004,Americano,5.50,45
+D005,Mocha,7.50,25
+D006,Green Tea,6.00,35
+D007,Strawberry Milkshake,12.50,30
+D008,Strawberry Matcha,14.00,35
+# ======================
+# FOOD MENU
+# ======================
+F001,Fried Rice,7.00,30
+F002,Lamb Steak,23.00,20
+F003,Chicken Burger,6.00,25
+F004,Spaghetti Carbonara,12.00,15
+F005,Beef Lasagna,14.00,10
+F006,Caesar Salad,8.50,18
+F007,Grilled Salmon,20.00,12
+
